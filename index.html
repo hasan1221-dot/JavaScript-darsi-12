@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="JavaScript-12.css">
+    <title>Document</title>
+</head>
+<body>
+    <script src="JavaScript-12.js" defer></script>
+    <div class="div">
+        <h1 class="title">📔Kitob Nashr Etish📖</h1>
+        <div class="form-group">
+            <label class="xizmat-label">Xizmatni tanlang:</label>
+            
+            <div class="checkbox-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" name="xizmat" value="muqova" data-narx="15000">
+                    <span>Qattiq muqova (+ 15 000 UZS)</span>
+                </label>
+            </div>
+            
+            <div class="checkbox-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" name="xizmat" value="rasmlar" data-narx="20000">
+                    <span>Rangli rasmlar (+ 20 000 UZS)</span>
+                </label>
+            </div>
+            
+            <div class="checkbox-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" name="xizmat" value="elektron" data-narx="10000">
+                    <span>Elektron kitob variant (PDF) (+ 10 000 UZS)</span>
+                </label>
+            </div>
+        </div>
+        
+        <button id="hisobla-btn" class="btn">To'lovni hisobla</button>
+        
+        <div id="natija" class="natija-box">
+            <h2>📄Nashr Tafsilotlari</h2>
+            <p id="natija-text"></p>
+        </div>
+    </div>
+</body>
+</html>
